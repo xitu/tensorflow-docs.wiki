@@ -8,3 +8,6 @@
 
 ## 术语表
 
+[人工智能术语表](https://github.com/xitu/tensorflow-docs/wiki/%E4%BA%BA%E5%B7%A5%E6%99%BA%E8%83%BD%E6%9C%AF%E8%AF%AD%E8%A1%A8)
+
+
