@@ -11,3 +11,9 @@ U3 | [U](#u) | [V](#v) | [W](#w) | [X](#x) | [Y](#y) | [Z](#z)
 英文/缩写|汉语|来源&扩展
 ---|---|---
 Absolute value rectification|绝对值整流|[1]
+
+
+### X
+英文/缩写 | 汉语 | 来源&扩展
+---|---|---
+Accelerated Linear Algebra/XLA | 线性代数加速编译框架 | 
