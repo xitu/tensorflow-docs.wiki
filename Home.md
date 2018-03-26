@@ -1,3 +1,7 @@
+## 文档指南
+
+- [推荐学习顺序](https://github.com/xitu/tensorflow-docs/wiki/%E6%8E%A8%E8%8D%90%E5%AD%A6%E4%B9%A0%E9%A1%BA%E5%BA%8F)
+
 ## 术语表
 
 - [人工智能术语表](https://github.com/xitu/tensorflow-docs/wiki/%E4%BA%BA%E5%B7%A5%E6%99%BA%E8%83%BD%E6%9C%AF%E8%AF%AD%E8%A1%A8)
